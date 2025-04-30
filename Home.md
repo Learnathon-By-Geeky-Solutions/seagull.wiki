@@ -29,21 +29,16 @@
 <hr data-start="990" data-end="993" class="">
 
 <h3 data-start="1373" data-end="1392" class="">Tech Stack</h3>
-Frontend
 
-- **React**
-  Builds a dynamic, component-based UI for seamless course, quiz and forum interactions.
-- **Tailwind CSS** 
-  Powers the responsive, modern design with a teal/blue aesthetic for a vibrant user experience.
-
-Backend
-
-- **Django**
-  Drives robust server-side logic for course management, quiz analysis, forum features, and secure authentication.
-- **Django REST Framework**
-  Provides scalable RESTful APIs for efficient frontend-backend communication.
-- **Hugging Face `unitary/toxic-bert`**  
-  Enables AI-powered toxicity detection to maintain a safe and respectful forum environment.</div>
+<!--StartFragment--><html><head></head><body>
+Layer | Technology
+-- | --
+Frontend | React.js, Tailwind CSS
+Backend | Django, Django REST Framework
+Authentication | Simple JWT
+Database | PostgreSQL
+DevOps | GitHub Actions, SonarCloud
+Deployment | Railway (Backend), Netlify (Frontend)
 
 <hr data-start="1368" data-end="1371" class="">
 
@@ -98,25 +93,5 @@ seagull
 └── .github
     └── workflows
 ```
-
-
-<hr data-start="1931" data-end="1934" class="">
-<h3 data-start="1936" data-end="1953" class="">Next Steps</h3>
-<blockquote data-start="1955" data-end="2080">
-<p data-start="1957" data-end="2080" class="">Use the sidebar to explore installation instructions, contribution guidelines, feature documentation, and deployment setup.</p>
-</blockquote>
-<p data-start="2082" data-end="2172" class="">We’re excited to share this platform and look forward to contributions from the community!</p>
-<!--EndFragment-->
-
-<!--StartFragment--><html><head></head><body>
-Layer | Technology
--- | --
-Frontend | React.js, Tailwind CSS
-Backend | Django, Django REST Framework
-Authentication | Simple JWT
-Database | PostgreSQL
-DevOps | GitHub Actions, SonarCloud
-Deployment | Railway (Backend), Netlify (Frontend)
-
 </body>
 </html>
