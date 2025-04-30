@@ -6,6 +6,15 @@
 
 <hr data-start="424" data-end="427" class="">
 
+## Table of Contents
+
+- [Project Overview](#-project-overview)
+- [Tech Stack](#-tech-stack)
+- [Team Members](#-team-members)
+- [Repository Structure](#-repository-structure)
+- [Next Steps](#-next-steps)
+
+
 <h3 data-start="429" data-end="452" class="">Project Overview</h3>
 <p data-start="454" data-end="538" class="">KUETX is designed with flexibility, performance, and usability in mind. It includes:</p>
 <ul data-start="540" data-end="988">
