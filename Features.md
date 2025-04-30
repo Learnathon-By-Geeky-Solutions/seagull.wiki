@@ -22,12 +22,19 @@ KUETX offers a comprehensive set of features tailored for students, mentors, and
 
 ---
 
-## User Authentication and Access Control
+## Authentication Features
 
-- JWT-based login and registration system
-- Email verification process for account activation
-- Role-based access: student, mentor, and admin
-- Restricted admin dashboard for platform control
+- **JWT-Based Authentication**  
+  Secure login and session management using JSON Web Tokens.
+
+- **Email Verification**  
+  Users must verify their email address before accessing the platform.
+
+- **Password Reset**  
+  Secure password reset via email with token-based validation.
+
+- **Password Constraints**  
+  Enforces strong password policies for better security.
 
 ---
 
