@@ -31,7 +31,10 @@ KUETX is structured into clearly defined modules. Here’s a simplified workflow
 
 Explore the full documentation by visiting the following pages:
 
-- [Tech Stack](./Tech-Stack)
-- [Features](./Features)
-- [Project Architecture](./Project-Architecture)
-- [Team](./Team)
+1. [Home](Home)
+2. [Tech Stack](Tech-Stack)
+3. [Features](Features)
+4. [Project Architecture](Project-Architecture)
+5. [User Journey](User-Journey)
+6. [Data Flow](Data-Flow)
+7. [Team](Team)
