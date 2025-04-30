@@ -1,6 +1,4 @@
-# KUETX Wiki
-
-## 📚 Pages
+## Pages
 
 - [Home](Home)
 - [Tech Stack](Tech-Stack)
