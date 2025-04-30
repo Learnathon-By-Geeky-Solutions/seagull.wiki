@@ -4,24 +4,92 @@ KUETX offers a comprehensive set of features tailored for students, mentors, and
 
 ---
 
-## Course Content Management
+### Course Interaction
 
-- Create and manage structured courses with sections and ordered content
-- Support for different content types: text, files, and video links
-- Admins and mentors can add, update, and delete course content
-- Students can browse, filter, and view course details
-- A PDF invoice will be downloaded after enrolling in a course.
+- **Browse Available Courses**  
+  Students can explore and enroll in courses based on topics, discovering relevant learning paths with ease.
+
+- **OTP Verification for Course Enrollment**  
+  A one-time password (OTP) is generated and shown during enrollment. The user must correctly enter the OTP to enroll in a course.
+
+- **Invoice Download**
+  An invoice pdf file will be downloaded automatically after course enrollment  
+
+- **Watch Lessons**  
+  Access embedded YouTube videos for engaging, high-quality course content delivered directly in the platform.
+
+- **Download Materials**  
+  Get access to PDFs and supplementary resources for offline learning, enhancing study flexibility.
+
+- **Instructor Course Management**  
+  Instructors can create, update, and delete their courses, tailoring content to meet student needs.
+
+- **Course Content Management**  
+  Instructors can manage course materials, including lessons, PDFs, and quizzes, ensuring up-to-date and organized content.
 
 ---
 
-## Exam System
+### Interactive Quizzes & Evaluation
 
-- Mentors can create and publish multiple-choice based exams
-- Students can attempt exams and get instant results
-- Secure exam environment with randomized question order
-- Exam records are stored for progress tracking and review
+- **Timed Quiz Sessions**  
+  Students take quizzes under time constraints, simulating real test conditions.
+
+- **Auto-Graded Scoring**  
+  Quiz submissions are automatically evaluated with instant feedback.
+
+- **Detailed Result Breakdown**  
+  Students receive question-wise analysis, showing correct answers.
+
+- **Progress Tracking**  
+  Quiz performance is recorded and reflected in the student's profile
+
+- **Re-attempts & Practice**  
+  Instructors can allow multiple attempts for practice and learning reinforcement.
 
 ---
+
+### Interactive Discussion Forum
+
+- **Post Creation and Management**  
+  Users can create, edit, and delete their own posts.
+
+- **Toxicity Detection**  
+  Posts are scanned in real-time using Hugging Face’s `unitary/toxic-bert` to prevent harmful or offensive content.
+
+- **Tagging System**  
+  Categorize posts with tags (e.g., "Python", "Django") for easy discovery and filtering of relevant topics.
+
+- **Nested Comments**  
+  Engage in threaded, hierarchical comment discussions, powered by MPTT for seamless reply chains.
+
+- **Upvote/Downvote System**  
+  Users can upvote or downvote posts to highlight quality content, with a vote score calculated as upvotes minus downvotes.
+
+- **Post Sorting Options**  
+  Filter and sort posts by tags, recent activity, or most voted all-time.
+
+- **User Authentication**  
+  Secure registration and login ensure personalized interactions with posts, comments, and votes.
+
+---
+
+### Dashboards & Analytics
+
+Insightful data visualization for both learners and instructors to monitor performance and progress.
+
+---
+
+### Admin Dashboard
+
+- **Course and Quiz Management**  
+  Admins can add, edit, and remove courses and quizzes, ensuring high-quality educational content.
+
+- **Platform Analytics**  
+  View key metrics, including active users in the last 7 days, total users, students, instructors, courses, and content count, with detailed user information (names and emails).
+
+- **Forum Moderation**  
+  Admins have delete access to all forum posts, maintaining a safe and constructive community environment.
+
 
 ## Authentication Features
 
@@ -36,37 +104,6 @@ KUETX offers a comprehensive set of features tailored for students, mentors, and
 
 - **Password Constraints**  
   Enforces strong password policies for better security.
-
----
-
-## Community Newsfeed
-
-- Public posts and announcements from mentors and admins
-- Users can view and engage with platform-wide updates
-- Posts include content such as text, links, and important dates
-
----
-
-## Admin Dashboard
-
-- Approve or remove content created by users
-- Monitor platform activity and oversee the entire system
-
----
-
-## Mentor Tools
-
-- Profile management and course publication
-- Ability to post in the newsfeed
-- Exam creation and student performance tracking
-
----
-
-## Student Experience
-
-- Access to enrolled courses and learning content
-- Ability to take exams and view results
-- Stay updated through the newsfeed
 
 ---
 
