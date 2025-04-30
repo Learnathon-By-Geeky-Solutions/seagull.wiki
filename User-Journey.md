@@ -61,7 +61,6 @@ This page walks through the typical user experiences within the KUETX Learning M
 
 **3. Moderate Content**  
 - View and manage all courses and content submissions.
-- Approve or delete posts from the newsfeed.
 
 **4. Platform Oversight**  
 - Monitor exam activity, user engagement, and database usage.
