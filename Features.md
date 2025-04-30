@@ -10,6 +10,7 @@ KUETX offers a comprehensive set of features tailored for students, mentors, and
 - Support for different content types: text, files, and video links
 - Admins and mentors can add, update, and delete course content
 - Students can browse, filter, and view course details
+- A PDF invoice will be downloaded after enrolling in a course.
 
 ---
 
